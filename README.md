@@ -1,6 +1,6 @@
 # seminar
 
-- [2026/07 オープンキャンパス](./202607_OpenCampus/README.md)
+- [2026/11 専門学校九州テクノカレッジ](./202611_KyushuTechnoCollege/README.md)
 
 ## Past seminars
 
@@ -15,5 +15,7 @@
 - [2025/10 Ruby協 Workshop](./202510_Ruby-b/README.md)
 - [2025/10 久留米高校](./202510_KurumeHighSchool/README.md)
 - [2025/11 専門学校九州テクノカレッジ](./202511_KyushuTechnoCollege/README.md)
+- [2026/07 オープンキャンパス](./202607_OpenCampus/README.md)
+- [2026/11 専門学校九州テクノカレッジ](./202611_KyushuTechnoCollege/README.md)
 
 
