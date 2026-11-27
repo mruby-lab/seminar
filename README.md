@@ -19,3 +19,7 @@
 - [2026/11 専門学校九州テクノカレッジ](./202611_KyushuTechnoCollege/README.md)
 
 
+## ファームウェア
+
+- [Nucleo F401RE 用ファームウェア（HEXファイル）](https://drive.google.com/file/d/1_IkhbLYrCtNZkoHCCcdaKGSrwQc0dif2/view?usp=sharing)  
+  このHEXファイルを、ストレージとなっている Nucleo F401RE ボードにドラッグ＆ドロップで投入することで、演習で使用するmruby/c対応マイコンボードとなります。
