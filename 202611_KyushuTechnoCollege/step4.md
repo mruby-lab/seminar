@@ -28,5 +28,6 @@ CdSを手で覆うなどして、明るさを変化させてみて、出力さ�
 
 <hr/>
 
+[**Move to next**](./step5.md)
 
 [**Back to top**](./README.md)
